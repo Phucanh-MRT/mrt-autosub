@@ -1,0 +1,112 @@
+# Mẫu của các chủ đề thêm sau. Sửa xong chạy: node tools/tao-chu-de.mjs
+# khuôn gốc | màu chữ đứng,màu viết tay[,màu dải nhãn] | chữ từng ô (cùng số ô và thứ tự với khuôn gốc)
+[bd] bat-dong-san Bất động sản
+da9 | DO1,KM | TÌM VỀ / CHỐN AN CƯ / Bình yên
+ld28 | N,NA | Căn / hộ / ven sông
+ld13 | TH,NA | Sổ hồng / trao tay / nhận nhà
+ld10 | N1,GO,N1 | Vị trí / VÀNG / KẾT NỐI TRUNG TÂM
+da4 | TH,NA | KHÔNG GIAN / ĐẲNG CẤP / Thượng lưu
+xe17 | NG,VA | Tầm nhìn / Ôm / trọn biển
+dc14 | KM,DO1 | MỞ CỬA / Đón / Ánh Nắng / BAN MAI
+xe1 | DO1,KM | Dấu ấn / CỦA SỰ / THỊNH VƯỢNG
+tt27 | NG,MT | Căn nhà / sống xanh / giữa phố
+ld19 | N,GO,DO | Giá / TỪ 2 TỶ 5 / SỔ RIÊNG TỪNG CĂN
+[dl] du-lich Du lịch
+ld21 | B,GO | Tháng 4 / Rong chơi / BIỂN XANH / nắng vàng
+ld27 | B,GO | ĐÀ / NẴNG / Mộng mơ
+da12 | MT,W | Chạm / Mây / Trời / Trên Đỉnh / Bà Nà
+da27 | TE,VA | Hè / Về / Với Biển / Vé & phòng
+tt7 | NG,MT | Xách balo / Đi / khắp nơi
+da16 | HN,MT | Check / IN HỘI AN / 3N2Đ
+xe19 | KD,VA | Săn mây / Bình Minh / Đà Lạt
+dc11 | NG,MT | HÀNH TRÌNH / 30 / Ngày / xuyên Việt
+dc28 | TE,KM | Thức dậy / Giữa thành phố / biển xanh
+da28 | CA,NG | TRỌN / GÓI TOUR / Cả nhà
+[gd] giao-duc Giáo dục
+ld15 | N,GO | Học / TIẾNG ANH / DỄ / THÔI MÀ!
+ld12 | B,DO | Gần / 100 BÀI / THỰC HÀNH
+ld3 | NG,VA | 5 / mẹo / GHI NHỚ / siêu tốc
+da6 | VA,W | Học / ÍT MÀ / chất
+da5 | CH,NG | Mỗi ngày / MỘT CHÚT / TIẾN BỘ
+tt22 | NG,MT | Sự / KIÊN TRÌ / MỖI NGÀY
+da4 | N,DO | ĐIỂM MƯỜI / KỲ THI / Tự tin
+tt9 | NG,VA | Kiến thức / nhỏ tạo nên / Tương lai
+ld10 | G,GO,G | Khoá học / MIỄN PHÍ / ĐĂNG KÝ NGAY HÔM NAY
+xe6 | N1,DO | KHAI MỞ / TIỀM NĂNG / Trong bạn
+[cn] cong-nghe Công nghệ, AI
+ld11 | LA,W,N | BÍ KÍP / TỰ ĐỘNG / Mọi thứ
+xe12 | NG,LA | Sự / BÙNG NỔ / CỦA CÔNG NGHỆ
+xe2 | LA,W | CHUYỂN ĐỔI / SỐ / Toàn diện
+xe5 | NG,MT,LA | CÔNG CỤ AI / THAY ĐỔI / cuộc chơi / DÙNG MIỄN PHÍ
+xe10 | NG,LA | Kết nối / Dữ / Liệu / Không giới hạn
+tt30 | NG,MT | Làm việc / cùng / trợ lý AI
+ld3 | LA,W | 7 / ứng / DỤNG / phải thử
+xe13 | TE,LA | Bảo mật / Mọi dữ liệu / của bạn
+tt4 | W,MT | Code / “sạch” / chạy mọi nơi
+ld28 | N,B | Lập / trình / từ số không
+[kd] kinh-doanh Kinh doanh
+xe8 | KD,NG | Khẳng / định / Dấu ấn / của / Chính Bạn
+da24 | DN,W | Doanh thu / TĂNG GẤP / LÊN / 300%
+da9 | DO1,VA | HIỂU KHÁCH / RỒI MỚI BÁN / Chân thành
+tt18 | NG,VA | KHÁCH HÀNG / CHỌN BẠN / vì sao
+da6 | CA,W | Chốt / ĐƠN / nhanh
+ld10 | N,GO,DO | Quy trình / 5 BƯỚC / TỪ Ý TƯỞNG ĐẾN ĐƠN ĐẦU
+xe7 | NG,VA | Đội ngũ / tạo nên / Thành công
+tt29 | NG,CA | BÁN ÍT / Mà chất / LÃI / HƠN / BÁN NHIỀU
+xe1 | KM,HO | Câu chuyện / CỦA MỘT / THƯƠNG HIỆU
+tt5 | NG,VA | VỐN ÍT / VẪN / khởi nghiệp
+[sk] suc-khoe Sức khoẻ
+ld18 | MT,CH,W | MỖI NGÀY / Ngủ ngon / NGỦ ĐỦ TÁM TIẾNG
+ld12 | G,B | Uống / 2 LÍT / NƯỚC MỖI NGÀY
+ld6 | G,GO | Sống / khoẻ / từ hôm nay
+da21 | MT,CH | Ăn / Xanh / Tươi / Khoẻ hơn
+ld9 | G,TH | Hơi thở / CHO TÂM TRÍ NHẸ NHÀNG
+tt28 | W,MT | Leo núi / mỗi tuần / dẻo dai hơn
+da5 | MT,NG | Bữa ăn / NHIỀU RAU / VẪN NGON
+ld20 | G,DO,G | Tim khoẻ / Sống lâu / ĐI BỘ MỖI NGÀY
+xe14 | TE,CH | LẮNG NGHE / cơ thể mình
+ld13 | G,GO | Giảm cân / đúng cách / không đói
+[km] khuyen-mai Khuyến mãi
+ld19 | DO,GO,DO | Sale / GIẢM NỬA GIÁ / CHỈ TRONG 3 NGÀY
+da4 | DO,GO | QUÀ TẶNG / TỪ 99K / Bất ngờ
+da9 | CA,W | SIÊU SALE / CUỐI TUẦN / Mua ngay
+da24 | VA,W | Freeship / TOÀN QUỐC / CHỈ / 3 NGÀY
+ld5 | DO,GO,DO | Tặng / QUÀ / KHÁCH HÀNG MỚI / HOÁ ĐƠN TỪ 500K
+da11 | VA,NG | SĂN DEAL / CỰC / “HỜI” / Kẻo lỡ
+ld10 | DO,GO,DO | Đồng giá / 99K / SỐ LƯỢNG CÓ HẠN
+da28 | CA,W | MUA 1 / TẶNG 1 / Nhanh tay
+ld12 | DO,GO | Còn / 24 GIỜ / CUỐI CÙNG
+da16 | VA,W | Vui / GIẢM 50% / 20.10
+[ch] cam-hung Truyền cảm hứng
+dc5 | NG,VA | CỨ / ĐI / RỒI / SẼ ĐẾN / Tin mình
+tt5 | NG,HO | SAI THÌ / LÀM / lại từ đầu
+da12 | NG,VA | Qua / Cơn / Mưa / Trời Lại / Sáng
+tt24 | W,MT | CHẬM LẠI / MỘT CHÚT / ĐỂ ĐI ĐƯỢC / xa hơn
+dc14 | NG,HR | ĐỪNG SỢ / Thử / Một Lần / CHO MÌNH
+xe15 | W,VA | BẮT ĐẦU / Từ / VIỆC / NHỎ NHẤT
+xe16 | KD,MT,TE2 | Vượt / Qua chính / BẢN THÂN / MỖI NGÀY MỘT CHÚT
+da9 | CA,NG | SỐNG / HẾT MÌNH / Tuổi trẻ
+tt21 | NG,HO | Đời vui / là khi / biết đủ
+dc28 | NG,VA | Viết tiếp / Câu chuyện / của bạn
+[mb] me-be Mẹ và bé
+ld8 | BL,GO,B | Bé / Ăn / ngon miệng / Lớn nhanh / MẸ YÊN TÂM
+ld12 | HD2,GO | Con / BIẾT ĐI / RỒI MẸ ƠI
+dc27 | HO,HR | Nhật ký / đầu đời / Của con
+dc30 | HR,HO | YÊU CON / NHIỀU LẮM / Mẹ nè
+dc20 | HO,W | THÁNG NĂM / Đầu / đời / Của con
+da7 | BL,HD2 | NGỦ NGON / BÉ NHÉ / Mẹ đây
+ld7 | BL,HD2,B | SỮA MẸ / MÓN QUÀ ĐẦU TIÊN / Cho con / MỖI NGÀY
+ld26 | G,GO | Con / cười / Nhà / vui
+da21 | HO,VA | Mẹ / Khéo / Chăm / Bé ngoan
+dc18 | MT,W | Lớn lên / CÙNG CON
+[le] le-tet Lễ, Tết
+ld21 | DO,GO | Tháng Giêng / Rực rỡ / SẮC XUÂN / sum vầy
+da9 | VA,HR | TẾT NÀY / SUM VẦY / Đoàn viên
+da4 | DO,NA | CHÚC MỪNG / NĂM MỚI / An khang
+dc16 | VA,W | VỀ / Ăn / TẾT
+da28 | CA,VA | TRUNG / THU VỀ / Trăng rằm
+dc30 | HR,HO | ĐONG ĐẦY / YÊU THƯƠNG / Tháng ba
+xe7 | NG,HR | Giáng sinh / an lành / Ấm áp
+da23 | DO,GO | Tất niên / SUM / HỌP / Cả nhà mình
+dc18 | VA,W | Giao thừa / PHÁO HOA
+ld28 | DO,GO | Lộc / xuân / đầy nhà

@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>Bảng 140 mẫu</title><style>body{margin:0;background:#222}canvas{display:block}</style><script type="module">
+// Bảng thẻ mẫu để so với bảng gốc. ?tu=0&den=28&cot=6
+import { MAU, fontMau } from './mau.js'; import { napFont, veThe } from './typo.js';
+const Q = new URLSearchParams(location.search), a = +(Q.get('tu') || 0), b = +(Q.get('den') || MAU.length), n = +(Q.get('cot') || 6), z = +(Q.get('z') || 1); const L = MAU.slice(a, b); await Promise.all(L.flatMap((m) => fontMau(m).map(napFont))); const w = 330 * z, h = 183 * z; const c = document.createElement('canvas'); c.width = w * n; c.height = Math.ceil(L.length / n) * h; document.body.append(c); const g = c.getContext('2d');
+L.forEach((m, i) => { const t = document.createElement('canvas'); t.width = w; t.height = h; veThe(t, m); g.drawImage(t, i % n * w, Math.floor(i / n) * h); g.fillStyle = '#f80'; g.font = '12px sans-serif'; g.fillText(m.id, i % n * w + 5, Math.floor(i / n) * h + 12); }); document.title = 'xong';
+</script>

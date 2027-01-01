@@ -1,0 +1,13 @@
+# Video và dự án của người dùng, bản xuất
+projects/
+__pycache__/
+*.mp4
+*.mov
+anh-mau/video-toxic-theo-mau.jpg
+anh-mau/nen-chu.jpg
+*.log
+.env*
+anh-mau/tron-mau.jpg
+
+# Anh co hinh cat tu mau goc cua nguoi khac, chi giu tren may
+anh-mau/so-sanh-*.jpg

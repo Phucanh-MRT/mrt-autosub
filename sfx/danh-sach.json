@@ -1,0 +1,114 @@
+[
+ {
+  "id": "whoosh-fast-soft",
+  "ten": "Vút nhẹ",
+  "chon": true,
+  "dai": 0.25,
+  "khop": 0.099
+ },
+ {
+  "id": "whoosh-fast-medium",
+  "ten": "Vút",
+  "chon": true,
+  "dai": 0.252,
+  "khop": 0.096
+ },
+ {
+  "id": "whoosh-medium-soft",
+  "ten": "Lướt gió",
+  "chon": false,
+  "dai": 0.543,
+  "khop": 0.229
+ },
+ {
+  "id": "swish-soft",
+  "ten": "Xoẹt nhẹ",
+  "chon": true,
+  "dai": 0.223,
+  "khop": 0.085
+ },
+ {
+  "id": "swish-medium",
+  "ten": "Xoẹt",
+  "chon": false,
+  "dai": 0.201,
+  "khop": 0.076
+ },
+ {
+  "id": "swipe-fast-soft",
+  "ten": "Quẹt",
+  "chon": false,
+  "dai": 0.206,
+  "khop": 0
+ },
+ {
+  "id": "pop-small-bubble",
+  "ten": "Bóp nhỏ",
+  "chon": true,
+  "dai": 0.081,
+  "khop": 0.01
+ },
+ {
+  "id": "pop-medium-bubble",
+  "ten": "Bóp",
+  "chon": true,
+  "dai": 0.126,
+  "khop": 0.011
+ },
+ {
+  "id": "pop-large-in",
+  "ten": "Bụp",
+  "chon": false,
+  "dai": 0.112,
+  "khop": 0.011
+ },
+ {
+  "id": "click-snap-soft",
+  "ten": "Búng tay",
+  "chon": false,
+  "dai": 0.148,
+  "khop": 0.015
+ },
+ {
+  "id": "click-tap-medium",
+  "ten": "Gõ",
+  "chon": false,
+  "dai": 0.022,
+  "khop": 0.009
+ },
+ {
+  "id": "click-mouse-soft",
+  "ten": "Nhấp chuột",
+  "chon": false,
+  "dai": 0.099,
+  "khop": 0.009
+ },
+ {
+  "id": "click-latch-medium",
+  "ten": "Cạch",
+  "chon": false,
+  "dai": 0.038,
+  "khop": 0.021
+ },
+ {
+  "id": "keyboard-letter-soft",
+  "ten": "Phím",
+  "chon": false,
+  "dai": 0.089,
+  "khop": 0.009
+ },
+ {
+  "id": "impact-light-soft",
+  "ten": "Chạm",
+  "chon": false,
+  "dai": 0.166,
+  "khop": 0.012
+ },
+ {
+  "id": "impact-medium-soft",
+  "ten": "Thịch",
+  "chon": false,
+  "dai": 0.21,
+  "khop": 0.013
+ }
+]
