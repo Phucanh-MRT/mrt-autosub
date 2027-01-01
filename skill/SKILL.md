@@ -37,6 +37,7 @@ Kiểm tra `curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:5800/`. Chư
 | `--dan "3=Khâu tốn công nhất;7=Nói thật là"` | Dòng dẫn nhỏ trên ý chính, chỉ chạy với mẫu `yc1`–`yc8` |
 | `--tranh-mat` | Khung ngang đặt chữ bên cạnh người; khung dọc đặt dưới mặt |
 | `--mau-theo-nen` | Nền lúc sáng lúc tối: chữ tự đổi màu sẫm trên nền sáng |
+| `--bo-mau goi-y` hoặc `--bo-mau <mã>` | Một bộ màu chung cho chữ cả video (144 bộ, mã ở `public/bomau.js`). `goi-y` chọn theo lời nói. Chỉ dùng khi người dùng muốn đồng bộ màu hoặc nêu màu; mặc định giữ màu gốc của mẫu |
 | `--som 0.3` | Chữ vào trước lời 0,3 giây |
 | `--nhan nhan.json` | `[{"loai":"phan","chu":"Bài thử 1","cau":1},{"loai":"tin","chu":"Nguồn: …","giay":12,"d":3}]` |
 

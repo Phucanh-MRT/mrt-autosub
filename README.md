@@ -47,3 +47,9 @@ Tất cả tắt sẵn, dự án cũ giữ nguyên hình.
 - **Mẫu Dẫn + ý chính** (`yc1`–`yc8`, khối `Y` trong `public/khoi.js`): dòng dẫn nhỏ, ý chính to. `cau.dan` là dòng dẫn riêng.
 - **Tránh mặt, đổi màu theo nền** (`kieu.tranhMat`, `kieu.mauTheoNen`): `py/soi.py` soi hình 2 lần mỗi giây, ghi `soi.json`; `public/soi.js` chọn chỗ và đo nền. Câu đã kéo tay thì giữ nguyên chỗ.
 - **Chữ vào sớm** (`kieu.som`), **nhãn** (`nhan`: `phan` góc trên, `tin` có hạn giờ), **soát chữ** (`public/soat.js`), **bản thử** (`lib/thu.mjs`, `--thu 10`).
+
+## Bộ màu chữ cả video
+Cột phải, mục đầu tiên. 144 bộ: 142 bộ của thư viện màu trong hub MRT Auto Video Editor và 2 bộ Tết, chia nhóm, tìm theo tên, mô tả hoặc mã màu, có gợi ý theo lời nói. Tắt sẵn (Màu gốc của mẫu).
+- `public/bomau.js`: kho màu và `vaiBo()` đổi bộ màu thành màu cho chữ thường, chữ đậm, viết tay, dải nhãn, hộp nền; tự nâng sáng hoặc hạ tối cho đủ tương phản. `toBo()` tô câu đã dàn, không đổi cỡ và chỗ đứng.
+- Giữ nguyên khi đổi mẫu hoặc trộn mẫu. Chọn bộ màu thì bỏ màu từng vai đã chỉnh tay; chỉnh tay sau đó thì được giữ. Chữ dùng màu phẳng, không chuyển sắc.
+- Dòng lệnh: `--bo-mau vq-mrt` hoặc `--bo-mau goi-y`.
